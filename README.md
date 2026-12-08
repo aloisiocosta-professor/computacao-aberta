@@ -13,6 +13,12 @@ Currículo aberto e independente para estudar **Ciência da Computação e Engen
 - [29 referências bibliográficas](bibliografia/catalogo.md), [sete cursos/conjuntos de aulas](bibliografia/cursos.md) e [filtro de e-books](bibliografia/filtro-ebooks.md).
 - [Metodologia](docs/metodologia.md), [curadoria](docs/curadoria.md), [buscas](docs/buscas.md), [decisões](docs/decisoes.md) e [pendências](docs/backlog.md).
 
+## Primeira sessão prática
+
+Comece por [PRG01 — Programação I](disciplinas/prg01.md), comum aos dois percursos. Escreva uma solução curta com decisão ou repetição. Registre entradas, saídas esperadas e um caso de limite; peça que outra pessoa repita o exercício a partir dessas anotações. Use a ficha como roteiro, sem inferir equivalência curricular.
+
+Ao editar o catálogo, altere primeiro os JSON, regenere as fichas e rode o validador. Revise o diff para confirmar quais saídas foram afetadas. Depois de versionar os artefatos gerados, uma nova geração na árvore limpa deve deixar `git diff --exit-code` sem diferenças. Essa verificação estrutural não substitui revisão científica.
+
 ## O que cada disciplina registra
 
 Tema/eixo → conhecimentos → habilidade observável → pré-requisitos → metodologia → atividade e avaliação → cursos → referências candidatas → limites de verificação.
